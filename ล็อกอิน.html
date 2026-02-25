@@ -84,7 +84,7 @@
                 localStorage.setItem('sessionUser', found.username); 
                 messageDiv.style.color = "#00FF88";
                 messageDiv.innerText = `ยินดีต้อนรับคุณ ${found.username}!`;
-                setTimeout(() => { window.location.href = "AI Transformation.html"; }, 1200);
+                setTimeout(() => { window.location.href = "index.html"; }, 1200);
             } else {
                 messageDiv.style.color = "#ff4444";
                 messageDiv.innerText = "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง!";
@@ -92,4 +92,5 @@
         });
     </script>
 </body>
+
 </html>
